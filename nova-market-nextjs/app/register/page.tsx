@@ -2,7 +2,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AuthForm from "@/components/AuthForm";
-import "./RegisterPage.css";
 
 export const metadata: Metadata = {
   title: "Create Account | NOVA Market",
