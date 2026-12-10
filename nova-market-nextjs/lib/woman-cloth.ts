@@ -1,0 +1,138 @@
+
+export type WomanProduct = {
+  id: string;
+  name: string;
+  category: string;
+  price: number;
+  oldPrice: number;
+  rating: number;
+  reviews: number;
+  image: string;
+};
+
+export const womanProducts: WomanProduct[] = [
+  {
+    id: "woman-1",
+    name: "Elegant Women's Summer Dress",
+    category: "Women's Clothing",
+    price: 55,
+    oldPrice: 75,
+    rating: 4.9,
+    reviews: 180,
+    image: "https://i.pinimg.com/736x/14/7a/7b/147a7becea1d9000af4794fb21c43408.jpg",
+  },
+  {
+    id: "woman-2",
+    name: "Women's Casual Outfit",
+    category: "Women's Clothing",
+    price: 42,
+    oldPrice: 55,
+    rating: 4.8,
+    reviews: 110,
+    image: "https://i.pinimg.com/736x/80/2a/88/802a889cb26fc7af7876bbe51c4d97be.jpg",
+  },
+  {
+    id: "woman-3",
+    name: "Women's Premium Blazer",
+    category: "Women's Clothing",
+    price: 78,
+    oldPrice: 95,
+    rating: 4.7,
+    reviews: 90,
+    image: "https://i.pinimg.com/1200x/de/8e/8d/de8e8dd80bc2ae83981f6de0068979d2.jpg",
+  },
+  {
+    id: "woman-4",
+    name: "Women's Stylish Top",
+    category: "Women's Clothing",
+    price: 32,
+    oldPrice: 42,
+    rating: 4.6,
+    reviews: 75,
+    image: "https://i.pinimg.com/736x/91/56/0f/91560f680ef3b92bffacab0c1e8774aa.jpg",
+  },
+  {
+    id: "woman-5",
+    name: "Women's Floral Maxi Dress",
+    category: "Women's Clothing",
+    price: 62,
+    oldPrice: 80,
+    rating: 4.9,
+    reviews: 125,
+    image: "https://i.pinimg.com/1200x/cc/d4/78/ccd47843cb5a609c2a7f227fcc4b53b6.jpg",
+  },
+  {
+    id: "woman-6",
+    name: "Women's Elegant White Dress",
+    category: "Women's Clothing",
+    price: 70,
+    oldPrice: 90,
+    rating: 4.8,
+    reviews: 98,
+    image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800",
+  },
+  {
+    id: "woman-7",
+    name: "Women's Casual Jeans",
+    category: "Women's Clothing",
+    price: 48,
+    oldPrice: 60,
+    rating: 4.7,
+    reviews: 115,
+    image: "https://i.pinimg.com/236x/b4/6a/ae/b46aaeeeff9c401eebd7e4ab3cfe9e88.jpg",
+  },
+  {
+    id: "woman-8",
+    name: "Women's Fashion Jacket",
+    category: "Women's Clothing",
+    department: "woman-cloth",
+    price: 85,
+    oldPrice: 105,
+    rating: 4.8,
+    reviews: 88,
+    image: "https://i.pinimg.com/1200x/0a/f1/25/0af12526adb5e04a443fef48808d7840.jpg",
+  },
+  {
+    id: "woman-9",
+    name: "Women's Pink Party Dress",
+    category: "Women's Clothing",
+    price: 58,
+    oldPrice: 72,
+    rating: 4.9,
+    reviews: 140,
+    image: "https://i.pinimg.com/736x/ca/01/c8/ca01c850bb4b5cf5ec8fccb2fb52fab7.jpg",
+  },
+  {
+    id: "woman-10",
+    name: "Women's Modern Fashion Outfit",
+    category: "Women's Clothing",
+    department: "woman-cloth",
+    price: 65,
+    oldPrice: 82,
+    rating: 4.7,
+    reviews: 105,
+    image: "https://i.pinimg.com/736x/8b/ab/5a/8bab5a51cdede01d287eaef5aa70e453.jpg",
+  },
+  {
+    id: "woman-10",
+    name: "Woolen Bodycon Inspo",
+    category: "Women's Clothing",
+    department: "woman-cloth",
+    price: 65,
+    oldPrice: 82,
+    rating: 4.7,
+    reviews: 105,
+    image: "https://i.pinimg.com/736x/76/a8/0c/76a80c79d3219b04cb3809e0e4968d94.jpg",
+  },
+  {
+    id: "woman-10",
+    name: "30 Picnic Outfits for Women Over 40: Fresh Summer...",
+    category: "Women's Clothing",
+    department: "woman-cloth",
+    price: 65,
+    oldPrice: 82,
+    rating: 4.7,
+    reviews: 105,
+    image: "https://i.pinimg.com/236x/4a/99/54/4a99541a6ef6188adbb73d0069b8302e.jpg",
+  },
+];

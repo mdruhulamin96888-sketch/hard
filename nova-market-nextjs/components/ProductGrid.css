@@ -1,0 +1,1155 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+/* ==========================================================
+   NOVA MARKET — Dark theme
+   Ink-blue surfaces, brass accent, serif display + clean sans
+   ========================================================== */
+
+.novaPage {
+  --bg: #0c0f14;
+  --bg-raised: #11151c;
+  --surface: #161b24;
+  --surface-2: #1c2230;
+  --line: rgba(255, 255, 255, 0.07);
+  --line-strong: rgba(255, 255, 255, 0.14);
+
+  --text: #eceff4;
+  --text-soft: #a4adbd;
+  --text-faint: #6c768a;
+
+  --brass: #d2b27a;
+  --brass-strong: #e4c68f;
+  --brass-ink: #1a1405;
+  --brass-soft: rgba(210, 178, 122, 0.12);
+  --brass-line: rgba(210, 178, 122, 0.35);
+
+  --danger: #e5766c;
+
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Instrument Serif", "Times New Roman", serif;
+
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+
+  --shell: 1240px;
+  --gutter: clamp(18px, 4vw, 40px);
+
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 500px at 85% -5%, rgba(210, 178, 122, 0.07), transparent 60%),
+    radial-gradient(800px 600px at -10% 30%, rgba(80, 110, 170, 0.08), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  color-scheme: dark;
+}
+
+.novaPage *,
+.novaPage *::before,
+.novaPage *::after {
+  box-sizing: border-box;
+}
+
+.novaPage a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.novaPage img {
+  display: block;
+  max-width: 100%;
+}
+
+.novaPage button,
+.novaPage input,
+.novaPage select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+.novaPage button {
+  cursor: pointer;
+}
+
+.novaPage :focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ---------- Announcement ---------- */
+
+.novaAnnouncement {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 9px var(--gutter);
+  background: var(--bg-raised);
+  border-bottom: 1px solid var(--line);
+  color: var(--text-soft);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-align: center;
+}
+
+.novaAnnouncement svg {
+  color: var(--brass);
+}
+
+.announcementDivider {
+  color: var(--text-faint);
+}
+
+/* ---------- Navbar ---------- */
+
+.novaNavbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px max(var(--gutter), calc((100vw - var(--shell)) / 2));
+  background: rgba(12, 15, 20, 0.78);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border-bottom: 1px solid var(--line);
+}
+
+.novaLogo {
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: var(--text);
+}
+
+.novaLogo span {
+  color: var(--brass);
+}
+
+.novaNavLinks {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.novaNavLinks a {
+  padding: 8px 16px;
+  border-radius: 999px;
+  color: var(--text-soft);
+  font-weight: 600;
+  transition: color 0.2s, background 0.2s;
+}
+
+.novaNavLinks a:hover {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.navShopButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--brass-line);
+  background: var(--brass-soft);
+  color: var(--brass-strong) !important;
+  font-weight: 700;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.navShopButton:hover {
+  background: var(--brass);
+  border-color: var(--brass);
+  color: var(--brass-ink) !important;
+}
+
+/* ---------- Department navigation ---------- */
+
+.novaPageNavigation {
+  max-width: var(--shell);
+  margin: 40px auto 0;
+  padding: 0 var(--gutter);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.pageNavigationHeading span {
+  display: block;
+  color: var(--brass);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.pageNavigationHeading p {
+  margin: 4px 0 0;
+  color: var(--text-soft);
+}
+
+.novaPageNavLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.novaPageNavItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 16px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text-soft);
+  font-weight: 600;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.novaPageNavItem svg:last-child {
+  opacity: 0.45;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.novaPageNavItem:hover {
+  border-color: var(--line-strong);
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+.novaPageNavItem:hover svg:last-child {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+.novaPageNavItem.activePageNav {
+  border-color: var(--brass-line);
+  background: var(--brass-soft);
+  color: var(--brass-strong);
+}
+
+/* ---------- Breadcrumb ---------- */
+
+.novaBreadcrumb {
+  max-width: var(--shell);
+  margin: 22px auto 0;
+  padding: 0 var(--gutter);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+.novaBreadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s;
+}
+
+.novaBreadcrumb a:hover {
+  color: var(--text);
+}
+
+.novaBreadcrumb > span {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* ---------- Hero ---------- */
+
+.novaHero {
+  position: relative;
+  max-width: var(--shell);
+  margin: 28px auto 0;
+  padding: clamp(32px, 5vw, 64px) var(--gutter);
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+  isolation: isolate;
+}
+
+.heroOrb {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+}
+
+.orbOne {
+  width: 380px;
+  height: 380px;
+  top: -80px;
+  right: 8%;
+  background: rgba(210, 178, 122, 0.16);
+}
+
+.orbTwo {
+  width: 320px;
+  height: 320px;
+  bottom: -60px;
+  left: -40px;
+  background: rgba(80, 110, 170, 0.18);
+}
+
+.novaHeroContent {
+  animation: novaRise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes novaRise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.novaBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--brass-line);
+  background: var(--brass-soft);
+  color: var(--brass-strong);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.novaHero h1 {
+  margin: 22px 0 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(48px, 7vw, 92px);
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  color: var(--text);
+}
+
+.novaHero h1 span {
+  font-style: italic;
+  color: var(--brass-strong);
+}
+
+.novaHeroContent > p {
+  margin: 22px 0 0;
+  max-width: 52ch;
+  color: var(--text-soft);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.heroActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 32px;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 26px;
+  border-radius: 999px;
+  background: var(--brass);
+  color: var(--brass-ink) !important;
+  font-weight: 800;
+  box-shadow: 0 10px 30px -10px rgba(210, 178, 122, 0.55);
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.primaryButton:hover {
+  background: var(--brass-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px -12px rgba(210, 178, 122, 0.65);
+}
+
+.heroQuality {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-soft);
+  font-weight: 600;
+}
+
+.heroQuality svg {
+  color: var(--brass);
+}
+
+.novaStats {
+  display: flex;
+  gap: clamp(24px, 4vw, 48px);
+  margin-top: 44px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.novaStats strong {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 1;
+  color: var(--text);
+}
+
+.novaStats span {
+  display: block;
+  margin-top: 6px;
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+/* Hero image */
+
+.novaHeroImage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  animation: novaRise 0.9s 0.1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.phoneAura {
+  position: absolute;
+  inset: 8% 6%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(210, 178, 122, 0.22), transparent 68%);
+  filter: blur(30px);
+  z-index: 0;
+}
+
+.heroImageFrame {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 4 / 4.6;
+  border-radius: 28px;
+  padding: 10px;
+  background: linear-gradient(160deg, var(--surface-2), var(--bg-raised));
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.8);
+}
+
+.heroImageFrame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  filter: saturate(0.92) contrast(1.03);
+}
+
+.heroFloatingCard {
+  position: absolute;
+  z-index: 2;
+  left: -4%;
+  bottom: 9%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: var(--r-md);
+  background: rgba(22, 27, 36, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.8);
+}
+
+.floatingPhoneIcon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: var(--brass-soft);
+  border: 1px solid var(--brass-line);
+  color: var(--brass-strong);
+}
+
+.heroFloatingCard strong {
+  display: block;
+  font-size: 14.5px;
+  line-height: 1.3;
+}
+
+.heroFloatingCard span {
+  color: var(--text-faint);
+  font-size: 12.5px;
+}
+
+/* ---------- Benefits ---------- */
+
+.novaBenefits {
+  max-width: var(--shell);
+  margin: 24px auto 0;
+  padding: 0 var(--gutter);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.novaBenefits > div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 22px;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: border-color 0.2s;
+}
+
+.novaBenefits > div:hover {
+  border-color: var(--brass-line);
+}
+
+.novaBenefits > div > svg {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 11px;
+  border-radius: 12px;
+  background: var(--brass-soft);
+  color: var(--brass-strong);
+}
+
+.novaBenefits span strong {
+  display: block;
+  font-size: 15px;
+}
+
+.novaBenefits small {
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+/* ---------- Collection ---------- */
+
+.novaCollection {
+  max-width: var(--shell);
+  margin: 0 auto;
+  padding: clamp(56px, 8vw, 96px) var(--gutter) 24px;
+  scroll-margin-top: 70px;
+}
+
+.collectionHeading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.collectionEyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--brass);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.collectionEyebrow > span {
+  width: 28px;
+  height: 1px;
+  background: var(--brass);
+}
+
+.collectionHeading h2 {
+  margin: 12px 0 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+}
+
+.collectionHeading h2 span {
+  font-style: italic;
+  color: var(--brass-strong);
+}
+
+.collectionHeading p {
+  margin: 10px 0 0;
+  color: var(--text-soft);
+}
+
+.productCount {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--text-soft);
+  font-weight: 700;
+}
+
+.productCount svg {
+  color: var(--brass);
+}
+
+/* ---------- Toolbar ---------- */
+
+.novaToolbar {
+  display: flex;
+  gap: 14px;
+  margin-top: 36px;
+}
+
+.novaSearch {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 18px;
+  height: 54px;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--text-faint);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.novaSearch:focus-within {
+  border-color: var(--brass-line);
+  box-shadow: 0 0 0 4px var(--brass-soft);
+  color: var(--brass);
+}
+
+.novaSearch input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: var(--text);
+}
+
+.novaSearch input::placeholder {
+  color: var(--text-faint);
+}
+
+.novaSearch button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--text-soft);
+  transition: background 0.2s, color 0.2s;
+}
+
+.novaSearch button:hover {
+  background: var(--line-strong);
+  color: var(--text);
+}
+
+.novaSortWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px 0 18px;
+  height: 54px;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--text-faint);
+  transition: border-color 0.2s;
+}
+
+.novaSortWrapper:focus-within {
+  border-color: var(--brass-line);
+}
+
+.novaSort {
+  height: 100%;
+  min-width: 170px;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.novaSort option {
+  background: var(--surface);
+  color: var(--text);
+}
+
+/* ---------- Categories ---------- */
+
+.novaCategories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.novaCategories button {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text-soft);
+  font-weight: 600;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.novaCategories button:hover {
+  border-color: var(--line-strong);
+  color: var(--text);
+  background: var(--surface);
+}
+
+.novaCategories button.selectedCategory {
+  background: var(--brass);
+  border-color: var(--brass);
+  color: var(--brass-ink);
+  font-weight: 800;
+}
+
+.novaCategories button.clearFilters {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  border-color: transparent;
+  color: var(--danger);
+}
+
+.novaCategories button.clearFilters:hover {
+  background: rgba(229, 118, 108, 0.1);
+  color: var(--danger);
+}
+
+/* ---------- Product grid ---------- */
+
+.novaProductGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.novaProductCard {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.3s, box-shadow 0.3s;
+}
+
+.novaProductCard:hover {
+  transform: translateY(-6px);
+  border-color: var(--brass-line);
+  box-shadow: 0 30px 50px -28px rgba(0, 0, 0, 0.9), 0 0 0 1px var(--brass-soft);
+}
+
+.novaProductImage {
+  position: relative;
+  aspect-ratio: 1 / 1.05;
+  overflow: hidden;
+  background: var(--bg-raised);
+}
+
+.novaProductImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.novaProductCard:hover .novaProductImage img {
+  transform: scale(1.06);
+}
+
+.novaProductImage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(12, 15, 20, 0.7), transparent 45%);
+  pointer-events: none;
+}
+
+.novaDiscount {
+  position: absolute;
+  z-index: 2;
+  top: 14px;
+  left: 14px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--brass);
+  color: var(--brass-ink);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.novaImageLabel {
+  position: absolute;
+  z-index: 2;
+  top: 14px;
+  right: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(12, 15, 20, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--line-strong);
+  color: var(--text);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.novaImageLabel svg {
+  color: var(--brass);
+}
+
+.novaQuickView {
+  position: absolute;
+  z-index: 2;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: var(--r-sm);
+  background: rgba(236, 239, 244, 0.95);
+  color: #11151c;
+  font-weight: 700;
+  font-size: 14px;
+  transform: translateY(150%);
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.novaProductCard:hover .novaQuickView,
+.novaProductCard:focus-visible .novaQuickView {
+  transform: translateY(0);
+}
+
+/* Product info */
+
+.novaProductInfo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px 20px 18px;
+}
+
+.novaProductMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--text-faint);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.novaProductMeta svg {
+  color: var(--brass);
+  opacity: 0.8;
+}
+
+.novaProductInfo h3 {
+  margin: 8px 0 0;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.novaRating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.novaRating svg {
+  color: var(--brass);
+}
+
+.novaRating strong {
+  color: var(--text);
+}
+
+.novaRating span {
+  color: var(--text-faint);
+}
+
+.novaPrice {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.novaPrice strong {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.novaPrice del {
+  color: var(--text-faint);
+  font-size: 14px;
+}
+
+.novaProductAction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  color: var(--text-soft);
+  font-weight: 600;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.novaArrow {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  color: var(--text-soft);
+  transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.25s;
+}
+
+.novaProductCard:hover .novaProductAction {
+  color: var(--brass-strong);
+}
+
+.novaProductCard:hover .novaArrow {
+  background: var(--brass);
+  border-color: var(--brass);
+  color: var(--brass-ink);
+  transform: rotate(45deg);
+}
+
+/* ---------- Empty state ---------- */
+
+.novaEmpty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 36px;
+  padding: 64px 24px;
+  text-align: center;
+  border-radius: var(--r-lg);
+  border: 1px dashed var(--line-strong);
+  background: var(--bg-raised);
+  color: var(--text-faint);
+}
+
+.novaEmpty svg {
+  color: var(--brass);
+  margin-bottom: 8px;
+}
+
+.novaEmpty h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 30px;
+  color: var(--text);
+}
+
+.novaEmpty p {
+  margin: 0;
+  max-width: 44ch;
+  color: var(--text-soft);
+}
+
+.novaEmpty button {
+  margin-top: 16px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--brass);
+  color: var(--brass-ink);
+  font-weight: 800;
+  transition: background 0.2s;
+}
+
+.novaEmpty button:hover {
+  background: var(--brass-strong);
+}
+
+/* ---------- Footer ---------- */
+
+.novaFooter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 72px;
+  padding: 48px var(--gutter) 40px;
+  text-align: center;
+  background: var(--bg-raised);
+  border-top: 1px solid var(--line);
+}
+
+.novaFooter p {
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.novaFooter > span {
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+/* ==========================================================
+   Responsive
+   ========================================================== */
+
+@media (max-width: 1024px) {
+  .novaHero {
+    grid-template-columns: 1fr;
+  }
+
+  .novaHeroImage {
+    max-width: 520px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .heroFloatingCard {
+    left: 2%;
+  }
+
+  .novaBenefits {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .novaNavLinks {
+    display: none;
+  }
+
+  .novaPageNavigation {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .novaPageNavLinks {
+    width: 100%;
+  }
+
+  .novaPageNavItem {
+    flex: 1 1 calc(50% - 10px);
+  }
+
+  .novaToolbar {
+    flex-direction: column;
+  }
+
+  .novaSort {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .novaSortWrapper {
+    width: 100%;
+  }
+
+  .novaStats {
+    gap: 22px;
+  }
+
+  .novaCategories button.clearFilters {
+    margin-left: 0;
+  }
+
+  .novaProductGrid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+  }
+
+  .novaQuickView {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .novaAnnouncement {
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+  }
+
+  .novaProductGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroFloatingCard {
+    position: static;
+    margin-top: 16px;
+  }
+
+  .novaHeroImage {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .novaPage *,
+  .novaPage *::before,
+  .novaPage *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
